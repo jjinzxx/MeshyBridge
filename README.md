@@ -1,4 +1,4 @@
-## MeshyBridge
+# MeshyBridge
 
 언리얼 엔진 에디터에서 이미지 한 장으로 3D 모델(GLB)을 생성하는 에디터 플러그인입니다.
 **TripoSR**, **Tripo3D**, **Meshy AI** 세 가지 백엔드를 하나의 도킹 패널에서 지원합니다.
@@ -66,38 +66,37 @@ Plugins/
 
 ### 사용 방법
 
-**1. 패널 열기**
+**1. 패널 열기**<br>
 ![패널 열기](images/screenshot_panel.png)
 - 에디터 상단 메뉴 **Window → Meshy Bridge** 클릭
 
-**2. 백엔드 탭 선택**
+**2. 백엔드 탭 선택**<br>
 ![백엔드 탭 선택](images/screenshot_backend1.png)
 ![백엔드 탭 선택](images/screenshot_backend2.png)
 ![백엔드 탭 선택](images/screenshot_backend3.png)
 - `TripoSR` / `Tripo3D` / `Meshy AI` 중 하나 선택
 
-**3. API 키 입력**
+**3. API 키 입력**<br>
 - 해당 서비스에서 발급받은 API 키를 입력 (입력 필드는 비밀번호 마스킹 처리됨)
 
-**4. 옵션 설정** *(백엔드별)*
-
+**4. 옵션 설정** *(백엔드별)*<br>
 | 백엔드 | 옵션 |
 |--------|------|
 | TripoSR | 배경 제거(Remove Background), 메시 해상도 선택 (128 Fast / 256 Default / 512 High) |
 | Tripo3D | 별도 옵션 없음 (이미지를 multipart로 업로드 후 자동 처리) |
 | Meshy AI | 아트 스타일 선택 (Realistic / Cartoon / Low-poly), 네거티브 프롬프트 입력 |
 
-**5. 이미지 선택**
+**5. 이미지 선택**<br>
 - `Select Image` 버튼 클릭 → PNG 또는 JPG 파일 선택
 
-**6. Generate 클릭**
+**6. Generate 클릭**<br>
 ![생성 클릭](images/screenshot_generate1.png)
 ![생성 클릭](images/screenshot_generate2.png)
 ![생성 클릭](images/screenshot_generate3.png)
 - 버튼을 클릭하면 업로드 → 생성 → 폴링 → 다운로드 → 임포트 순서로 자동 진행
 - 상태 표시줄과 프로그레스 바로 각 단계 확인 가능
 
-**7. 결과 확인**
+**7. 결과 확인**<br>
 ![결과 확인](images/screenshot_result1.png)
 ![결과 확인](images/screenshot_result2.png)
 - 완료 후 생성된 GLB 파일이 콘텐츠 브라우저의 `/Game/MeshyBridge/` 경로에 자동 임포트됩니다.

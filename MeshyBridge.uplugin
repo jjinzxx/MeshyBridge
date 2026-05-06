@@ -1,0 +1,24 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Meshy Bridge",
+	"Description": "Import 3D models from photos using Meshy AI API",
+	"Category": "Content Creation",
+	"CreatedBy": "Claude",
+	"CreatedByURL": "",
+	"DocsURL": "https://docs.meshy.ai",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "MeshyBridge",
+			"Type": "Editor",
+			"LoadingPhase": "PostEngineInit"
+		}
+	]
+}

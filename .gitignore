@@ -3,6 +3,7 @@ Binaries/
 Intermediate/
 
 # IDE
+.git/
 .vs/
 .vscode/
 .idea/
